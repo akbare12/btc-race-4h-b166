@@ -6,5 +6,8 @@ Parameter: EMA 17/41, ROC(35) ≥ 48, pureL +8 win22, anti-chase ROC(10) < 77, r
 
 ## Hasil grade-local
 
-- Net PnL: (diisi setelah grade)
-- Trades: (diisi setelah grade)
+- Net PnL: +$11,843637 (2x fees: +$9,486816)
+- Trades: 23, win rate 9,09%, max drawdown 0,76%, 0 rejected
+- Fee: $2,353216
+- Guardrails met, status finished, L1 regrade reproduced byte for byte
+- action_log_sha256: 1373b50f00b70989111fed20cc129392fb4052f9e300e02ce7d617fb584a85c8
